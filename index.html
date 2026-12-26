@@ -335,6 +335,20 @@ h2.big .rd{text-shadow:0 0 26px var(--glow)}
 .skill::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(180deg,var(--red3),var(--blood));transform:scaleY(0);transform-origin:top;transition:transform .4s}
 .skill:hover{border-color:rgba(224,51,36,.65);box-shadow:9px 9px 0 rgba(193,39,27,.55),0 22px 44px rgba(0,0,0,.5)}
 .skill:hover::before{transform:scaleY(1)}
+
+/* skills color fix */
+#skills .skill-grid{gap:18px;margin-top:44px;counter-reset:skill}
+#skills .skill{counter-increment:skill;padding:24px 26px 26px;border:1.5px solid rgba(224,51,36,.45);border-top:4px solid var(--red);background:radial-gradient(420px 220px at 0% 0%,rgba(193,39,27,.20),transparent 62%),linear-gradient(160deg,#1a1211,#100f0f 68%);box-shadow:6px 6px 0 rgba(193,39,27,.35)}
+#skills .skill::before{transform:scaleY(1);width:4px}
+#skills .skill:hover{transform:translate(-3px,-3px);border-color:rgba(255,70,51,.8);box-shadow:10px 10px 0 rgba(193,39,27,.65),0 22px 44px rgba(0,0,0,.5)}
+#skills .skill h3{color:#fff;font-size:13px;margin-bottom:18px}
+#skills .skill h3::before{content:counter(skill,decimal-leading-zero);font-family:Anton,sans-serif;font-size:22px;letter-spacing:.04em;color:var(--red2);line-height:1}
+#skills .skill h3::after{background:linear-gradient(90deg,rgba(224,51,36,.65),transparent)}
+#skills .tech{gap:8px}
+#skills .tech span{font-size:12px;color:var(--paper);padding:7px 12px;border:1px solid rgba(232,228,218,.34);background:rgba(232,228,218,.07)}
+#skills .tech span:first-child{background:var(--red);border-color:var(--red2);color:#fff;font-weight:700}
+#skills .tech span:hover{background:var(--red);border-color:var(--red2);color:#fff}
+@media(max-width:860px){#skills .skill{padding:22px}}
 .row:hover{background:linear-gradient(90deg,rgba(193,39,27,.13),transparent 65%)}
 .row:hover .no{color:rgba(224,51,36,.18);-webkit-text-stroke-color:var(--red3)}
 .edu{box-shadow:14px 14px 0 rgba(193,39,27,.55)}
@@ -517,6 +531,8 @@ h2.big .rd{text-shadow:0 0 26px var(--glow)}
         <div class="tech"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Docker</span><span>Render</span><span>Vercel</span></div></div>
       <div class="skill rv"><h3>Core CS</h3>
         <div class="tech"><span>Data Structures and Algorithms</span><span>OOP</span><span>DBMS</span><span>Operating Systems</span><span>Computer Networks</span><span>System Design basics</span></div></div>
+      <div class="skill rv d1"><h3>Languages</h3>
+        <div class="tech"><span>English</span><span>Hindi</span><span>Marwari</span><span>Assamese</span></div></div>
     </div>
   </section>
 
