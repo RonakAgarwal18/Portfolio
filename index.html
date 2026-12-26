@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ronak Agarwal - Portfolio</title>
-<meta name="description" content="Ronak Agarwal, BTech Electrical Engineering at NIT Silchar, from Guwahati, Assam. Builder, E-Cell Executive Head, ML Club Marketing and PR Head. Projects, leadership and journey.">
+<meta name="description" content="Ronak Agarwal, BTech Electrical Engineering at NIT Silchar, from Guwahati, Assam. Builder, E-Cell Executive Head, ML Club Marketing and PR Head. Projects, skills, leadership, achievements, education and journey.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
@@ -160,6 +160,7 @@ h2.big .rd{color:var(--red2)}
 .card .sub{display:inline-block;font-family:"JetBrains Mono";font-size:12px;letter-spacing:.08em;color:var(--red2);border-bottom:1px solid rgba(193,39,27,.55);padding-bottom:2px;margin:-4px 0 14px;position:relative;z-index:1;transition:.25s;word-break:break-all}
 .card .sub:hover{color:var(--paper);border-bottom-color:var(--paper)}
 .card[id]{scroll-margin-top:110px}
+section[id]{scroll-margin-top:80px}
 .abtn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;font-family:"JetBrains Mono";font-size:11.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;border:1px solid var(--line2);transition:.25s}
 .abtn svg{width:15px;height:15px}
 .abtn:hover{border-color:var(--paper);transform:translateY(-2px)}
@@ -196,6 +197,7 @@ h2.big .rd{color:var(--red2)}
 .skill h3::after{content:"";height:1px;flex:1;background:var(--line)}
 .skill p{color:var(--gray);font-size:14.5px;line-height:1.8}
 .skill p b{color:var(--paper);font-weight:600}
+.skill .tech{margin:0}
 
 /* education */
 .edu{margin-top:52px;border:2px solid var(--paper2);background:linear-gradient(160deg,#171716,#101010);padding:clamp(30px,5vw,52px);position:relative;overflow:hidden;box-shadow:12px 12px 0 rgba(232,228,218,.06)}
@@ -259,7 +261,7 @@ footer .end b{color:var(--red2);font-style:normal}
 <nav>
   <a class="logo" href="#top"><span class="seal">RA</span><span><b>Ronak Agarwal</b><small>Electrical Engineering &middot; NIT Silchar</small></span></a>
   <div class="navlinks">
-    <a href="#about">About</a><a href="#projects">Projects</a><a href="#leadership">Leadership</a><a href="#journey">Journey</a>
+    <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#leadership">Leadership</a><a href="#achievements">Achievements</a><a href="#education">Education</a><a href="#journey">Journey</a>
   </div>
   <a class="nav-cta" href="#contact">Contact</a>
 </nav>
@@ -398,9 +400,29 @@ footer .end b{color:var(--red2);font-style:normal}
   </section>
 
 
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="chapter rv"><span><span class="no">Chapter 03</span> &middot; Skills</span><span class="pg">p. 03</span></div>
+    <h2 class="big rv">Tools I<br><span class="it">work with</span><span class="rd">.</span></h2>
+    <p class="lead rv">The stack behind the products above, plus the core computer science I practise every day.</p>
+    <div class="skill-grid">
+      <div class="skill rv"><h3>Languages</h3>
+        <div class="tech"><span>Python</span><span>C++</span><span>TypeScript</span><span>JavaScript</span><span>HTML</span><span>CSS</span></div></div>
+      <div class="skill rv d1"><h3>Web and Backend</h3>
+        <div class="tech"><span>React</span><span>Node.js</span><span>Express</span><span>NestJS</span><span>Tailwind CSS</span><span>Flask</span><span>Streamlit</span></div></div>
+      <div class="skill rv"><h3>ML and Data</h3>
+        <div class="tech"><span>scikit-learn</span><span>TensorFlow</span><span>PyTorch</span><span>OpenCV</span><span>KeyBERT</span><span>MySQL</span></div></div>
+      <div class="skill rv d1"><h3>Tools and Platforms</h3>
+        <div class="tech"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Docker</span><span>Render</span><span>Vercel</span></div></div>
+      <div class="skill rv"><h3>Core CS</h3>
+        <div class="tech"><span>Data Structures and Algorithms</span><span>OOP</span><span>DBMS</span><span>Operating Systems</span><span>Computer Networks</span><span>System Design basics</span></div></div>
+    </div>
+  </section>
+
   <!-- LEADERSHIP -->
   <section id="leadership">
-    <div class="chapter rv"><span><span class="no">Chapter 03</span> &middot; Leadership</span><span class="pg">p. 03</span></div>
+    <div class="chapter rv"><span><span class="no">Chapter 04</span> &middot; Leadership</span><span class="pg">p. 04</span></div>
     <h2 class="big rv">Teams led.<br><span class="it">Things shipped</span><span class="rd">.</span></h2>
     <div class="rows">
       <div class="row rv"><div class="no">01</div><div>
@@ -421,20 +443,57 @@ footer .end b{color:var(--red2);font-style:normal}
     </div>
   </section>
 
-  <!-- JOURNEY -->
-  <section id="journey">
-    <div class="chapter rv"><span><span class="no">Chapter 04</span> &middot; Journey and Now</span><span class="pg">p. 04</span></div>
-    <h2 class="big rv">Where I am<br><span class="it">right now</span><span class="rd">.</span></h2>
+
+  <!-- ACHIEVEMENTS -->
+  <section id="achievements">
+    <div class="chapter rv"><span><span class="no">Chapter 05</span> &middot; Achievements</span><span class="pg">p. 05</span></div>
+    <h2 class="big rv">Results with<br><span class="it">numbers attached</span><span class="rd">.</span></h2>
+    <div class="rows">
+      <div class="row rv"><div class="no">01</div><div>
+        <span class="when"><b>2026</b> &middot; IIT Bombay</span>
+        <h3>Winner, Advanced Track, <span class="hl">National Entrepreneurship Challenge 2026</span></h3>
+        <p>E-Cell IIT Bombay. I led the 7-member E-Cell NIT Silchar team to first place among 5,000+ college teams.</p>
+      </div><div class="arr">→</div></div>
+      <div class="row rv"><div class="no">02</div><div>
+        <span class="when"><b>2025</b></span>
+        <h3><span class="hl">EIC 2025</span> winning team</h3>
+        <p>Part of the winning team at EIC 2025.</p>
+      </div><div class="arr">→</div></div>
+      <div class="row rv"><div class="no">03</div><div>
+        <span class="when"><b>2026</b> &middot; Ongoing</span>
+        <h3>Daily DSA practice <span class="hl">for a year</span></h3>
+        <p>Started October 2026. Striver A2Z and LeetCode, every day, with 66+ active days as of 26 December 2026.</p>
+      </div><div class="arr">→</div></div>
+      <div class="row rv"><div class="no">04</div><div>
+        <span class="when"><b>2026</b> &middot; NIT Silchar</span>
+        <h3>Semester 5 SGPA <span class="hl">8.93</span></h3>
+        <p>CGPA 8.27 through Semester 5 in BTech Electrical Engineering at NIT Silchar.</p>
+      </div><div class="arr">→</div></div>
+    </div>
+  </section>
+
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="chapter rv"><span><span class="no">Chapter 06</span> &middot; Education</span><span class="pg">p. 06</span></div>
+    <h2 class="big rv">Electrical,<br><span class="it">by degree</span><span class="rd">.</span></h2>
     <div class="edu rv">
       <h3>National Institute of Technology, Silchar</h3>
-      <p class="deg">BTech, Electrical Engineering &middot; UG 2024 batch &middot; class of 2028 &middot; Assam, India</p>
+      <p class="deg">BTech, Electrical Engineering &middot; 2024 to 2028 &middot; UG 2024 batch &middot; class of 2028 &middot; Assam, India</p>
       <div class="nums">
         <div><b>8.27<i> / 10</i></b><span>CGPA through Semester 5</span></div>
         <div><b>8.93</b><span>Semester 5 SGPA</span></div>
         <div><b>2028</b><span>Graduating class</span></div>
       </div>
       <p>Halfway through the degree, heading into Semester 6. Electrical engineering is the base; software and leadership are what I build on top of it.</p>
+      <p><strong style="color:var(--paper)">Relevant coursework:</strong> Digital Signal Processing, Signals and Systems, Control Systems, Power Electronics, Programming and Data Structures, Microprocessors and Microcontrollers, Digital Electronics, Mathematics.</p>
     </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section id="journey">
+    <div class="chapter rv"><span><span class="no">Chapter 07</span> &middot; Journey and Now</span><span class="pg">p. 07</span></div>
+    <h2 class="big rv">Where I am<br><span class="it">right now</span><span class="rd">.</span></h2>
     <div class="skill-grid">
       <div class="skill rv"><h3>Every day</h3>
         <p><b>Daily DSA practice for a year</b>, started October 2026. Striver A2Z and LeetCode, one day at a time, tracked in public.</p></div>
