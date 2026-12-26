@@ -1,0 +1,225 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "roast.ronakagarwal.dev"
+        }
+      ],
+      "destination": "https://roastleague.vercel.app",
+      "permanent": false
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "roast.ronakagarwal.dev"
+        }
+      ],
+      "destination": "https://roastleague.vercel.app",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "rosense.ronakagarwal.dev"
+        }
+      ],
+      "destination": "https://rosense.streamlit.app",
+      "permanent": false
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "rosense.ronakagarwal.dev"
+        }
+      ],
+      "destination": "https://rosense.streamlit.app",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "roscan.ronakagarwal.dev"
+        }
+      ],
+      "destination": "https://roscan.streamlit.app",
+      "permanent": false
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "roscan.ronakagarwal.dev"
+        }
+      ],
+      "destination": "https://roscan.streamlit.app",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "roamly.ronakagarwal.dev"
+        }
+      ],
+      "destination": "https://roamly-jdxc.onrender.com",
+      "permanent": false
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "roamly.ronakagarwal.dev"
+        }
+      ],
+      "destination": "https://roamly-jdxc.onrender.com",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "promptheist.ronakagarwal.dev"
+        }
+      ],
+      "destination": "https://github.com/RonakAgarwal18/PromptHeist",
+      "permanent": false
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "promptheist.ronakagarwal.dev"
+        }
+      ],
+      "destination": "https://github.com/RonakAgarwal18/PromptHeist",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "smartreview.ronakagarwal.dev"
+        }
+      ],
+      "destination": "https://github.com/RonakAgarwal18/Smart-review-analysis",
+      "permanent": false
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "smartreview.ronakagarwal.dev"
+        }
+      ],
+      "destination": "https://github.com/RonakAgarwal18/Smart-review-analysis",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "dsa.ronakagarwal.dev"
+        }
+      ],
+      "destination": "https://github.com/RonakAgarwal18/DSA-Journey",
+      "permanent": false
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "dsa.ronakagarwal.dev"
+        }
+      ],
+      "destination": "https://github.com/RonakAgarwal18/DSA-Journey",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "electra.ronakagarwal.dev"
+        }
+      ],
+      "destination": "https://github.com/RonakAgarwal18/electra-blogs",
+      "permanent": false
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "electra.ronakagarwal.dev"
+        }
+      ],
+      "destination": "https://github.com/RonakAgarwal18/electra-blogs",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "climate.ronakagarwal.dev"
+        }
+      ],
+      "destination": "https://ronakagarwal.dev/#climate",
+      "permanent": false
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "climate.ronakagarwal.dev"
+        }
+      ],
+      "destination": "https://ronakagarwal.dev/#climate",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "nirogya.ronakagarwal.dev"
+        }
+      ],
+      "destination": "https://ronakagarwal.dev/#nirogya",
+      "permanent": false
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "nirogya.ronakagarwal.dev"
+        }
+      ],
+      "destination": "https://ronakagarwal.dev/#nirogya",
+      "permanent": false
+    }
+  ]
+}
