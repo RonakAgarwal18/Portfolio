@@ -221,5 +221,27 @@
       "destination": "https://ronakagarwal.dev/#nirogya",
       "permanent": false
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "travel.ronakagarwal.dev"
+        }
+      ],
+      "destination": "/travel.html"
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "travel.ronakagarwal.dev"
+        }
+      ],
+      "destination": "/travel.html"
+    }
   ]
 }
