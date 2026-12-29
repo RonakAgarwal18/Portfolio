@@ -223,6 +223,22 @@ section[id]{scroll-margin-top:80px}
 .contact h2 .rd{color:var(--red2)}
 .contact p{color:var(--gray);margin:26px auto 40px;max-width:560px;font-size:16.5px;position:relative}
 .contact .hero-cta{justify-content:center;margin:0;position:relative}
+/* contact form */
+.tech-form{position:relative;z-index:2;max-width:620px;margin:44px auto 0;text-align:left;background:rgba(10,10,10,.72);border:1.5px solid var(--line2);box-shadow:8px 8px 0 rgba(193,39,27,.45);padding:clamp(24px,4vw,36px)}
+.tech-form label{display:block;font-family:"JetBrains Mono",monospace;font-size:10.5px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--gray);margin:0 0 9px}
+.tech-form label::before{content:"■ ";color:var(--red2);font-size:8px}
+.tech-form input[type=text],.tech-form input[type=email],.tech-form textarea{width:100%;background:var(--panel);border:1px solid var(--line2);color:var(--paper);font-family:Inter,system-ui,sans-serif;font-size:15.5px;line-height:1.55;padding:13px 15px;margin:0 0 20px;border-radius:0;outline:none;transition:border-color .25s,box-shadow .25s}
+.tech-form textarea{min-height:132px;resize:vertical}
+.tech-form input::placeholder,.tech-form textarea::placeholder{color:var(--dim)}
+.tech-form input:focus,.tech-form textarea:focus{border-color:var(--red2);box-shadow:0 0 0 1px var(--red2),0 0 22px rgba(224,51,36,.22)}
+.tech-form .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0;pointer-events:none}
+.tech-form .send-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;width:100%;padding:15px 24px;font-family:"JetBrains Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;background:var(--red);color:#fff;border:1px solid var(--red);cursor:pointer;transition:.25s;box-shadow:5px 5px 0 rgba(232,228,218,.18)}
+.tech-form .send-btn:hover:not(:disabled){background:var(--red2);border-color:var(--red2);transform:translateY(-2px);box-shadow:7px 7px 0 rgba(0,0,0,.55),0 0 26px rgba(224,51,36,.35)}
+.tech-form .send-btn:disabled{opacity:.65;cursor:wait}
+.tech-form .form-status{display:none;margin-top:18px;padding:13px 15px;font-size:14.5px;line-height:1.55;border:1px solid var(--line2)}
+.tech-form .form-status.ok{display:block;color:var(--paper);border-color:var(--red2);background:rgba(193,39,27,.14)}
+.tech-form .form-status.err{display:block;color:#ffb4ab;border-color:var(--red);background:rgba(193,39,27,.18)}
+@media(max-width:700px){.tech-form{margin-top:34px;box-shadow:6px 6px 0 rgba(193,39,27,.45)}}
 #dragstamp{position:absolute;right:34px;bottom:30px;width:96px;height:96px;border:2.5px solid var(--red2);border-radius:50%;color:var(--red2);display:grid;place-items:center;text-align:center;font-family:"JetBrains Mono";font-size:9.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;line-height:1.6;transform:rotate(-14deg);cursor:grab;user-select:none;-webkit-user-select:none;touch-action:none;background:rgba(10,10,10,.45);z-index:3}
 #dragstamp:active{cursor:grabbing}
 #dragstamp small{display:block;font-size:8px;letter-spacing:.3em;color:#e88}
@@ -650,6 +666,20 @@ h2.big .rd{text-shadow:0 0 26px var(--glow)}
         <a class="btn" href="https://github.com/RonakAgarwal18" target="_blank" rel="noopener">github.com/RonakAgarwal18</a>
         <a class="btn" href="https://www.linkedin.com/in/RonakAgarwal18/" target="_blank" rel="noopener">linkedin.com/in/RonakAgarwal18</a>
       </div>
+      <form class="tech-form" id="techContactForm" action="https://api.web3forms.com/submit" method="POST" aria-label="Let's Build What's Next contact form">
+        <input type="hidden" name="access_key" value="98347b4a-2681-4e3b-bb65-09e47be90d7c">
+        <input type="hidden" name="subject" value="New tech portfolio enquiry">
+        <input type="hidden" name="from_name" value="ronakagarwal.dev">
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label for="tech-cf-name">Name / Company</label>
+        <input id="tech-cf-name" type="text" name="name" placeholder="Your name or company" required autocomplete="name">
+        <label for="tech-cf-email">Email</label>
+        <input id="tech-cf-email" type="email" name="email" placeholder="you@company.com" required autocomplete="email">
+        <label for="tech-cf-message">Message</label>
+        <textarea id="tech-cf-message" name="message" placeholder="Tell me about the role, project or collaboration..." required></textarea>
+        <button class="send-btn" type="submit" id="tech-cf-submit">Send &rarr;</button>
+        <div class="form-status" id="tech-cf-status" role="status" aria-live="polite"></div>
+      </form>
       <div id="dragstamp" title="Drag me">Ronak<br>Agarwal<small>Drag the seal</small></div>
     </div>
   </section>
@@ -741,6 +771,37 @@ h2.big .rd{text-shadow:0 0 26px var(--glow)}
       frame.style.transform='rotate(.6deg) perspective(900px) rotateY('+(x*7)+'deg) rotateX('+(-y*7)+'deg) translateY(-4px)';
     });
     frame.addEventListener('mouseleave',function(){ frame.style.transform=''; });
+  }
+  /* tech contact form (Web3Forms, no reload) */
+  var techForm = document.getElementById('techContactForm');
+  if(techForm){
+    techForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var btn = document.getElementById('tech-cf-submit');
+      var status = document.getElementById('tech-cf-status');
+      btn.disabled = true; btn.textContent = 'Sending...';
+      status.className = 'form-status'; status.textContent = '';
+      fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: {'Content-Type':'application/json', 'Accept':'application/json'},
+        body: JSON.stringify(Object.fromEntries(new FormData(techForm)))
+      }).then(function(res){
+        return res.json().then(function(data){ return {ok: res.ok, data: data}; });
+      }).then(function(result){
+        if(result.ok && result.data.success){
+          status.className = 'form-status ok';
+          status.textContent = 'Message sent. I will get back to you soon.';
+          techForm.reset();
+        } else {
+          throw new Error((result.data && result.data.message) || 'Failed');
+        }
+      }).catch(function(){
+        status.className = 'form-status err';
+        status.textContent = 'Could not send. Please email ronak.agarwal.work@gmail.com directly.';
+      }).finally(function(){
+        btn.disabled = false; btn.innerHTML = 'Send &rarr;';
+      });
+    });
   }
 })();
 </script>
