@@ -376,6 +376,89 @@ h2.big .rd{text-shadow:0 0 26px var(--glow)}
  .hero .file,.hero h1,.hero .role,.hero .sub,.hero .quote,.hero .hero-cta,.frame .stamp,.hero::after{animation:none!important}
  .marquee{transform:none}.rv{filter:none}
 }
+
+/* ===== mobile layout (<=768px) ===== */
+@media(max-width:768px){
+ html,body{overflow-x:clip;max-width:100%}
+ nav{padding:12px 16px;gap:10px}
+ .logo{gap:10px;min-width:0}
+ .seal{width:34px;height:34px;font-size:13px}
+ .logo b{font-size:14px;white-space:nowrap}
+ .logo small{font-size:8.5px;letter-spacing:.24em;white-space:nowrap}
+ .nav-cta{padding:10px 12px;font-size:10px;letter-spacing:.14em;white-space:nowrap;min-height:44px;display:inline-flex;align-items:center}
+ .wrap{padding:0 18px}
+ section{padding:72px 0 12px}
+ section[data-ghost]::before{font-size:96px;top:18px;right:0}
+ .chapter{gap:10px;font-size:10px;letter-spacing:.24em;margin-bottom:20px}
+ .chapter .pg{display:none}
+ h2.big{font-size:clamp(38px,12vw,64px)}
+ .lead{font-size:15.5px;margin-top:18px}
+ .hero{min-height:auto;grid-template-columns:1fr;gap:40px;padding:104px 0 52px}
+ .hero::after{width:320px;height:320px;right:-130px}
+ .hero .file{font-size:10px;letter-spacing:.26em;gap:10px}
+ .hero h1{font-size:19vw;margin:20px 0 4px}
+ .role{font-size:20px;margin:16px 0 8px}
+ .sub{font-size:15.5px}
+ .hero-cta{gap:10px;margin-top:28px}
+ .btn{padding:13px 18px;font-size:11px;min-height:44px}
+ .btn.mail{word-break:break-all}
+ .frame{max-width:100%;box-shadow:8px 8px 0 rgba(193,39,27,.85),8px 8px 0 2px #060606}
+ .frame:hover{box-shadow:10px 10px 0 rgba(224,51,36,.95),10px 10px 0 2px #060606}
+ .frame .ph{max-height:58svh}
+ .frame .cap{padding:14px}
+ .frame .cap .t{font-size:9px;letter-spacing:.24em}
+ .frame .cap .t b{font-size:18px}
+ .frame .stamp{width:60px;height:60px;font-size:7.5px}
+ .stats{grid-template-columns:repeat(2,1fr);margin-top:44px;box-shadow:6px 6px 0 rgba(193,39,27,.16)}
+ .stats div{padding:18px 14px}
+ .stats div:nth-child(2n){border-right:none}
+ .stats .v{font-size:30px}
+ .stats .d{font-size:12.5px}
+ .quote p{font-size:17px}
+ .scroll-hint{letter-spacing:.28em}
+ .marquee{transform:none;padding:13px 0}
+ .marquee span{font-size:11px;padding:0 20px;gap:40px}
+ .chips{gap:8px;margin-top:28px}
+ .chip{padding:11px 14px;font-size:11px;min-height:44px;display:inline-flex;align-items:center}
+ .grid,.skill-grid{gap:18px;margin-top:36px}
+ .card{padding:26px 20px 24px}
+ .card .idx{font-size:60px;right:14px}
+ .card h3{font-size:36px;margin:16px 0 10px}
+ .card p{font-size:15px}
+ .card .actions{gap:9px}
+ .abtn{padding:12px 16px;min-height:44px}
+ .rows{margin-top:36px}
+ .row{grid-template-columns:1fr;gap:10px;padding:28px 6px}
+ .row:hover{padding-left:14px}
+ .row .arr{display:none}
+ .row .no{font-size:38px}
+ .row h3{font-size:22px}
+ .row p{font-size:15px}
+ .skill{padding:22px 20px}
+ #skills .skill{padding:22px 20px}
+ .edu{margin-top:36px;padding:28px 20px;box-shadow:8px 8px 0 rgba(193,39,27,.55)}
+ .edu::before{font-size:130px;bottom:-30px}
+ .edu .nums{display:grid;grid-template-columns:1fr 1fr;width:100%}
+ .edu .nums div{padding:14px;border-bottom:1px solid var(--line)}
+ .edu .nums div:nth-child(2n){border-right:none}
+ .edu .nums b{font-size:28px}
+ .contact{margin:80px 0 0;padding:44px 18px;box-shadow:8px 8px 0 rgba(193,39,27,.5)}
+ .contact h2{font-size:13vw}
+ .contact p{font-size:15.5px;margin:20px auto 30px}
+ .tech-form{margin-top:30px;padding:22px 18px;box-shadow:6px 6px 0 rgba(193,39,27,.45)}
+ .tech-form input[type=text],.tech-form input[type=email],.tech-form textarea{font-size:16px;padding:13px 14px}
+ .tech-form .send-btn{min-height:48px}
+ footer{padding:48px 18px 56px}
+ footer .mono{letter-spacing:.2em;line-height:2}
+}
+@media(max-width:480px){
+ .logo small{display:none}
+ .hero h1{font-size:20vw}
+ .stats{grid-template-columns:1fr 1fr}
+ .card h3{font-size:32px}
+ .hero-cta .btn{flex:1 1 auto;justify-content:center;text-align:center}
+ .contact .hero-cta .btn{flex:1 1 100%}
+}
 </style>
 <noscript><style>#loader{display:none}.rv{opacity:1;transform:none}</style></noscript>
 </head>
